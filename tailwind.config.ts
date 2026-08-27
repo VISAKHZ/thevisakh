@@ -38,11 +38,11 @@ const config: Config = {
         grid: "40px 40px",
       },
       keyframes: {
-        pulse-line: {
+        "pulse-line": {
           "0%": { strokeDashoffset: "240" },
           "100%": { strokeDashoffset: "0" },
         },
-        node-blink: {
+        "node-blink": {
           "0%, 100%": { opacity: "0.35" },
           "50%": { opacity: "1" },
         },
